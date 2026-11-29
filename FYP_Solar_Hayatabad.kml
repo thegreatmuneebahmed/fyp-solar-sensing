@@ -1,0 +1,1283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>FYP_Solar_Hayatabad.kml</name>
+	<StyleMap id="m_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="msn_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_ylw-pushpin</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>3</width>
+		</LineStyle>
+		<PolyStyle>
+			<fill>0</fill>
+		</PolyStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>3</width>
+		</LineStyle>
+		<PolyStyle>
+			<fill>0</fill>
+		</PolyStyle>
+	</Style>
+	<Style id="sh_ylw-pushpin">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff1c7e22</color>
+			<width>3</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>00ffffff</color>
+		</PolyStyle>
+	</Style>
+	<Style id="sn_ylw-pushpin">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<BalloonStyle>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff1c7e22</color>
+			<width>3</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>00ffffff</color>
+		</PolyStyle>
+	</Style>
+	<Folder>
+		<name>FYP_Solar_Hayatabad</name>
+		<open>1</open>
+		<Style>
+			<ListStyle>
+				<listItemType>check</listItemType>
+				<bgColor>00ffffff</bgColor>
+				<maxSnippetLines>2</maxSnippetLines>
+			</ListStyle>
+		</Style>
+		<Folder>
+			<name>2020</name>
+		</Folder>
+		<Folder>
+			<name>2021</name>
+		</Folder>
+		<Folder>
+			<name>2022</name>
+		</Folder>
+		<Folder>
+			<name>2023</name>
+		</Folder>
+		<Folder>
+			<name>2024</name>
+		</Folder>
+		<Folder>
+			<name>2025</name>
+		</Folder>
+		<Folder>
+			<name>AOI_Boundary</name>
+			<open>1</open>
+			<Placemark>
+				<name>Hayatabad_AOI</name>
+				<styleUrl>#m_ylw-pushpin</styleUrl>
+				<Polygon>
+					<tessellate>1</tessellate>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								71.41053866936434,33.98908678455009,0 71.41175465398972,33.98675989903401,0 71.41255009829494,33.98289966494831,0 71.41323600157982,33.97986463634952,0 71.41435633268166,33.97773364768226,0 71.41476691731654,33.9764336778826,0 71.41339202887569,33.9722086024988,0 71.41218445208207,33.9684464709616,0 71.41186094242026,33.96612711103393,0 71.41194776496003,33.96304439681623,0 71.41200921357208,33.96125542235014,0 71.41206950699316,33.95951628726519,0 71.41209517482467,33.95877810149433,0 71.41226829605446,33.95872454528756,0 71.41223586437354,33.95838885555211,0 71.41232166136783,33.95838086235345,0 71.41229398575118,33.95805667779857,0 71.41241958566918,33.95803254681914,0 71.41281672955877,33.95518436446383,0 71.41375284133774,33.95258120504225,0 71.41731552826008,33.95010765595482,0 71.41961045224531,33.94772455012845,0 71.423255858513,33.94651936000839,0 71.42770463374337,33.94381841156986,0 71.43014697244273,33.94090289498104,0 71.43418784838538,33.94177294745538,0 71.43452742019048,33.94153738741239,0 71.43543583016695,33.94145539818041,0 71.43700112578875,33.94107183296628,0 71.43797862791212,33.94094133010586,0 71.43812621347401,33.94164222217698,0 71.44116905287885,33.94932809744994,0 71.44541106920823,33.95581465707714,0 71.44615617182478,33.95890947149669,0 71.44662143368902,33.95966383617019,0 71.44765416117247,33.96155339436413,0 71.45036116540768,33.96773968757275,0 71.45385416566099,33.97508123894474,0 71.45908305286065,33.98479657926759,0 71.4607690777743,33.99087028145139,0 71.46170434674217,33.99416240217428,0 71.46202115066963,33.99534341204822,0 71.46208547478336,33.99667003186695,0 71.46037611673002,33.9966448216754,0 71.45905007025877,33.99670912756309,0 71.45715316539462,33.99693125785651,0 71.4435411104802,33.99743176297419,0 71.43533158625731,33.99766816008096,0 71.43191175569427,33.99849923718265,0 71.42894153059288,33.99915201722033,0 71.42717402851481,33.9990676082356,0 71.42283831746948,33.99845801779482,0 71.41965438006147,33.9986843509781,0 71.41276009696446,33.99946452613777,0 71.40689556609075,33.99920118627116,0 71.40388786554963,33.99787021840901,0 71.40353146737588,33.99741521317862,0 71.41053866936434,33.98908678455009,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+			<Placemark>
+				<name>Squared Boundary</name>
+				<styleUrl>#msn_ylw-pushpin</styleUrl>
+				<Polygon>
+					<tessellate>1</tessellate>
+					<outerBoundaryIs>
+						<LinearRing>
+							<coordinates>
+								71.40240289826646,33.99999747671902,0 71.40240160416492,33.9408001446272,0 71.46360131801808,33.94079945930047,0 71.46359986754254,34.00002305559579,0 71.40240289826646,33.99999747671902,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
+		<Document>
+			<name>Scan_Grid.kml</name>
+			<open>1</open>
+			<Style id="inline">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline0">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline1">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline10">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline11">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline12">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline13">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline14">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<StyleMap id="inline15">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline16</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline21</styleUrl>
+				</Pair>
+			</StyleMap>
+			<Style id="inline16">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline17">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline18">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<StyleMap id="inline19">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline0</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline28</styleUrl>
+				</Pair>
+			</StyleMap>
+			<Style id="inline2">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<StyleMap id="inline20">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline53</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline12</styleUrl>
+				</Pair>
+			</StyleMap>
+			<Style id="inline21">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline22">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline230">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline238">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline2313">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline2312">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline237">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline2311">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline233">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline232">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline234">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline2310">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline239">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline231">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline235">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline23">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline236">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline24">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline25">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline26">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<StyleMap id="inline27">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline18</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline40</styleUrl>
+				</Pair>
+			</StyleMap>
+			<Style id="inline28">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline29">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<StyleMap id="inline3">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline50</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline11</styleUrl>
+				</Pair>
+			</StyleMap>
+			<Style id="inline30">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline31">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline32">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<StyleMap id="inline33">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline10</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline24</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline3411">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline235</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline418</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline34">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline2313</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline410</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline3412">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline236</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline4113</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline3413">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline2310</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline4111</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline340">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline232</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline4110</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline341">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline2312</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline4112</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline342">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline239</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline416</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline343">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline230</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline419</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline348">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline234</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline414</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline344">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline233</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline411</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline345">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline238</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline417</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline346">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline23</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline41</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline347">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline237</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline415</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline349">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline231</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline412</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline3410">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline2311</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline413</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline35">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline30</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline13</styleUrl>
+				</Pair>
+			</StyleMap>
+			<Style id="inline36">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<StyleMap id="inline37">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline25</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline31</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline38">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline58</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline39">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline22</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline4</styleUrl>
+				</Pair>
+			</StyleMap>
+			<Style id="inline4">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline40">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline41">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline414">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline410">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline4112">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline417">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline4110">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline4113">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline419">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline413">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline418">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline416">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline412">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline411">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline4111">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline415">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline42">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline43">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<StyleMap id="inline44">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline32</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline26</styleUrl>
+				</Pair>
+			</StyleMap>
+			<Style id="inline45">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<StyleMap id="inline46">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline17</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline1</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline47">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline9</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline52</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline48">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline36</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline29</styleUrl>
+				</Pair>
+			</StyleMap>
+			<Style id="inline49">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline5">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline50">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline51">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline52">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline53">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<StyleMap id="inline54">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline45</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline7</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline55">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline51</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline8</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline56">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline42</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline43</styleUrl>
+				</Pair>
+			</StyleMap>
+			<StyleMap id="inline57">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline49</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline2</styleUrl>
+				</Pair>
+			</StyleMap>
+			<Style id="inline58">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<StyleMap id="inline6">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#inline5</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#inline14</styleUrl>
+				</Pair>
+			</StyleMap>
+			<Style id="inline7">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline8">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Style id="inline9">
+				<LineStyle>
+					<color>ff00ffff</color>
+					<width>3</width>
+				</LineStyle>
+			</Style>
+			<Folder>
+				<name>Scan_Grid</name>
+				<open>1</open>
+				<Placemark>
+					<name>Strip_01</name>
+					<styleUrl>#inline46</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.40004036687586,34.00000308472982,0 71.46570261947977,34.00002297832092,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_02</name>
+					<open>1</open>
+					<styleUrl>#inline57</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.40001771572699,33.99817576198514,0 71.46557886869626,33.9982220729546,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_03</name>
+					<open>1</open>
+					<styleUrl>#inline37</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39999398690126,33.99637090145298,0 71.46554539461341,33.99642315407829,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_04</name>
+					<open>1</open>
+					<styleUrl>#inline20</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39996984468939,33.99456454985649,0 71.46557511126137,33.99461200493955,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_05</name>
+					<open>1</open>
+					<styleUrl>#inline38</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.40005201529432,33.99274733285499,0 71.46545121061489,33.99280671168547,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_06</name>
+					<styleUrl>#inline35</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.40008201025213,33.99094644272899,0 71.46533642226395,33.99100132875012,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_07</name>
+					<open>1</open>
+					<styleUrl>#inline56</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39863900345316,33.98918279542824,0 71.46703614227943,33.98919633603768,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_08</name>
+					<open>1</open>
+					<styleUrl>#inline3</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.3985725811138,33.9873806585814,0 71.46730533680373,33.98739422452402,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_09</name>
+					<open>1</open>
+					<styleUrl>#inline54</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39851552630283,33.98557634988369,0 71.46733316918251,33.98559093256166,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_10</name>
+					<open>1</open>
+					<styleUrl>#inline39</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39860985818629,33.98377286715403,0 71.46732046761538,33.98379226412926,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_11</name>
+					<open>1</open>
+					<styleUrl>#inline27</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39877212998395,33.98196881836553,0 71.4672498181197,33.98198903743765,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_12</name>
+					<open>1</open>
+					<styleUrl>#inline48</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39878885950338,33.98016465364103,0 71.4672559126964,33.98018600129673,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_13</name>
+					<open>1</open>
+					<styleUrl>#inline55</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39877176663214,33.97836169928,0 71.46721928407878,33.97838054884758,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_14</name>
+					<open>1</open>
+					<styleUrl>#inline6</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39878417392839,33.97655764172699,0 71.46723676842299,33.9765759669662,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_15</name>
+					<open>1</open>
+					<styleUrl>#inline33</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39877131526202,33.97475354565329,0 71.46721189221624,33.97477313063217,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_16</name>
+					<open>1</open>
+					<styleUrl>#inline47</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39874982250934,33.97295093603833,0 71.46722971660618,33.97297183443725,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_17</name>
+					<open>1</open>
+					<styleUrl>#inline44</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39876590975044,33.97114900039228,0 71.46720430655805,33.97116899550094,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_18</name>
+					<styleUrl>#inline19</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.3987754548875,33.96934514001152,0 71.46721030459361,33.96936555629037,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_19</name>
+					<open>1</open>
+					<styleUrl>#inline15</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39878730365095,33.96754207471255,0 71.46723416380004,33.9675620423517,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_20</name>
+					<open>1</open>
+					<styleUrl>#inline347</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39874767656966,33.96573885459797,0 71.46720690798392,33.96575888499378,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_21</name>
+					<open>1</open>
+					<styleUrl>#inline343</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39876416787619,33.96393547509386,0 71.46721496340005,33.96395500677706,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_22</name>
+					<open>1</open>
+					<styleUrl>#inline3413</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39878441259823,33.96213300622098,0 71.46721563894772,33.96215130038167,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_23</name>
+					<open>1</open>
+					<styleUrl>#inline342</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39878383018613,33.96032950617331,0 71.46721431963356,33.96034686980331,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_24</name>
+					<open>1</open>
+					<styleUrl>#inline341</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39878857507597,33.95852571296273,0 71.46721047194005,33.95854389446342,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_25</name>
+					<open>1</open>
+					<styleUrl>#inline346</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39877353291733,33.95672338419788,0 71.46722469354644,33.95674043855853,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_26</name>
+					<open>1</open>
+					<styleUrl>#inline345</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.398785757471,33.9549200068523,0 71.46721413018643,33.95493715667136,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_27</name>
+					<open>1</open>
+					<styleUrl>#inline3410</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39878433353419,33.95311682361805,0 71.46722656443039,33.95313453371256,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_28</name>
+					<open>1</open>
+					<styleUrl>#inline3411</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39879358541634,33.95131353646742,0 71.46724994941813,33.95133231600501,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_29</name>
+					<open>1</open>
+					<styleUrl>#inline34</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39879082427025,33.94951073415802,0 71.46720424147978,33.94952914812292,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_30</name>
+					<open>1</open>
+					<styleUrl>#inline3412</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39877649080981,33.94770802185502,0 71.46721567580305,33.94772509017371,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_31</name>
+					<open>1</open>
+					<styleUrl>#inline344</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39878664593671,33.94590501066244,0 71.46723788561937,33.94591902703242,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_32</name>
+					<open>1</open>
+					<styleUrl>#inline349</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39875733586466,33.94410083835149,0 71.4672269467098,33.94411610741188,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_33</name>
+					<open>1</open>
+					<styleUrl>#inline340</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39878061074,33.94229711644329,0 71.46721877829032,33.94231269581284,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+				<Placemark>
+					<name>Strip_34</name>
+					<open>1</open>
+					<styleUrl>#inline348</styleUrl>
+					<LineString>
+						<tessellate>1</tessellate>
+						<coordinates>
+							71.39878667581675,33.94049125173029,0 71.46723346223968,33.940511641109,0 
+						</coordinates>
+					</LineString>
+				</Placemark>
+			</Folder>
+		</Document>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1155"></atom:link>
+	</Folder>
+</Document>
+</kml>
