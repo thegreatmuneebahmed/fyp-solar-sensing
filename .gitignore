@@ -1,0 +1,182 @@
+﻿# Large model weights & datasets (exceed GitHub 100MB limit)
+*.pth
+*.pt
+*.onnx
+*.h5
+*.ckpt
+
+# Duplicate / reference sub-repositories & templates & backups
+fyp_hina/
+template/
+New folder/
+FYP2_Mid_Evaluation_Final/10_Backups/
+
+# Raw training dataset image tiles (downloaded via training/data/download_datasets.py)
+FYP-main (1)/FYP-main/training/data/COCO/**/*.jpg
+FYP-main (1)/FYP-main/training/data/YOLO/**/*.jpg
+
+# Dependencies, virtual environments, and build caches
+node_modules/
+**/node_modules/
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.codex-presentation-build/
+**/.codex-presentation-build/
+.ipynb_checkpoints/
+
+# OS metadata
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# SHA-256 deduplicated redundant copies (preserved on disk, skipped from Git upload)
+diagrams/png_clean/Fig1_System_Architecture.png
+diagrams/png_clean/Fig2_Methodology_Pipeline.png
+diagrams/png_clean/Fig3_Software_Component_Diagram.png
+diagrams/png_clean/Fig4_Use_Case_Diagram.png
+diagrams/png_clean/Fig5_Activity_Diagram.png
+diagrams/png_clean/Fig6_Dataset_Organization.png
+diagrams/png_clean/Fig7_Sequence_Diagram.png
+FYP1_Materials/FYP 1 Material Fall 25/Evaluation Rubrics FYP I & II Combine.pdf
+FYP2_Mid_Evaluation_Final/07_Final_Report/Final_FYP2_Report.pdf
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/activity_diagram.jpeg
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/bib.bib
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/chapter1.tex
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/chapter2.tex
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/chapter3.tex
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/chapter4.tex
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/chapter5.tex
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/chapter6.tex
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/chapter7.tex
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/FASTLogo.jpg
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/fast-nuces-bs.cls
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/annotation/coco_test_ground_truth_overlay.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/annotation/generate_coco_gt_overlay.py
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/dataset/hayatabad_2025_test_patch.jpg
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/diagrams/activity_diagram.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/diagrams/class_diagram.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/diagrams/dataset_schema.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/diagrams/methodology_pipeline.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/diagrams/plantuml_activity_diagram.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/diagrams/plantuml_class_diagram.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/diagrams/plantuml_dataset_schema.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/diagrams/plantuml_methodology_pipeline.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/diagrams/plantuml_sequence_diagram.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/diagrams/plantuml_system_architecture.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/diagrams/plantuml_use_case_diagram.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/diagrams/sequence_diagram.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/diagrams/system_architecture.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/diagrams/use_case_diagram.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/models/colab_mask_rcnn_overlay.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/models/colab_single_image_model_outputs.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/models/image.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/models/image2.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/models/image3.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/models/mask_rcnn_box_ap50_comparison.png
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/Figures/models/mask_rcnn_box_ap50_comparison.svg
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/README.md
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/sequence_diagram.jpeg
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/thesis.tex
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/tikz-uml.sty
+FYP2_Mid_Evaluation_Final/07_Final_Report/LaTeX_Source/use_case_diagram.jpg
+FYP2_Mid_Evaluation_Final/07_Final_Report/Solar_Sensing_FYP2_Overleaf_Final.zip
+FYP2_Mid_Evaluation_Final/08_Final_Presentation/FYP2_Mid_Evaluation_Solar_Sensing_Final.pptx
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/Fig1_System_Architecture.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/Fig2_Methodology_Pipeline.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/Fig3_Software_Component_Diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/Fig4_Use_Case_Diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/Fig5_Activity_Diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/Fig6_Dataset_Organization.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/Fig7_Sequence_Diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PlantUML/Fig1_System_Architecture.puml
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PlantUML/Fig2_Methodology_Pipeline.puml
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PlantUML/Fig3_Software_Component_Diagram.puml
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PlantUML/Fig4_Use_Case_Diagram.puml
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PlantUML/Fig5_Activity_Diagram.puml
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PlantUML/Fig6_Dataset_Organization.puml
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PlantUML/Fig7_Sequence_Diagram.puml
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/activity_diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/class_diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/dataset_schema.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/Fig1_System_Architecture.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/Fig2_Methodology_Pipeline.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/Fig3_Software_Component_Diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/Fig4_Use_Case_Diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/Fig5_Activity_Diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/Fig6_Dataset_Organization.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/Fig7_Sequence_Diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/methodology_pipeline.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/plantuml_activity_diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/plantuml_class_diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/plantuml_dataset_schema.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/plantuml_methodology_pipeline.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/plantuml_sequence_diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/plantuml_system_architecture.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/plantuml_use_case_diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/sequence_diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/system_architecture.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/PNG/use_case_diagram.png
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/SVG/Fig1_System_Architecture.svg
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/SVG/Fig2_Methodology_Pipeline.svg
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/SVG/Fig3_Software_Component_Diagram.svg
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/SVG/Fig4_Use_Case_Diagram.svg
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/SVG/Fig5_Activity_Diagram.svg
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/SVG/Fig6_Dataset_Organization.svg
+FYP2_Mid_Evaluation_Final/09_Final_Diagrams/SVG/Fig7_Sequence_Diagram.svg
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2021/test/_annotations.coco.json
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2021/train/_annotations.coco.json
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2021/valid/_annotations.coco.json
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2022/test/_annotations.coco.json
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2022/train/_annotations.coco.json
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2022/valid/_annotations.coco.json
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2023/test/_annotations.coco.json
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2023/train/_annotations.coco.json
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2023/valid/_annotations.coco.json
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2024/test/_annotations.coco.json
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2024/train/_annotations.coco.json
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2024/valid/_annotations.coco.json
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2025/test/_annotations.coco.json
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2025/test/images/patch16_Base6_2025_jpg.rf.0772e953632d5e000532006006c547c3.jpg
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2025/train/_annotations.coco.json
+FYP-main (1)/FYP-main/training/data/solar-panels-COCO/2025/valid/_annotations.coco.json
+Overleaf_LaTeX_Source/Figures/diagrams/activity_diagram.png
+Overleaf_LaTeX_Source/Figures/diagrams/class_diagram.png
+Overleaf_LaTeX_Source/Figures/diagrams/dataset_schema.png
+Overleaf_LaTeX_Source/Figures/diagrams/methodology_pipeline.png
+Overleaf_LaTeX_Source/Figures/diagrams/plantuml_activity_diagram.png
+Overleaf_LaTeX_Source/Figures/diagrams/plantuml_class_diagram.png
+Overleaf_LaTeX_Source/Figures/diagrams/plantuml_dataset_schema.png
+Overleaf_LaTeX_Source/Figures/diagrams/plantuml_methodology_pipeline.png
+Overleaf_LaTeX_Source/Figures/diagrams/plantuml_sequence_diagram.png
+Overleaf_LaTeX_Source/Figures/diagrams/plantuml_system_architecture.png
+Overleaf_LaTeX_Source/Figures/diagrams/plantuml_use_case_diagram.png
+Overleaf_LaTeX_Source/Figures/diagrams/sequence_diagram.png
+Overleaf_LaTeX_Source/Figures/diagrams/system_architecture.png
+Overleaf_LaTeX_Source/Figures/diagrams/use_case_diagram.png
+Overleaf_LaTeX_Source/Figures/models/colab_mask_rcnn_overlay.png
+Overleaf_LaTeX_Source/Figures/models/colab_single_image_model_outputs.png
+Overleaf_LaTeX_Source/Figures/models/image.png
+Overleaf_LaTeX_Source/Figures/models/image2.png
+Overleaf_LaTeX_Source/Figures/models/image3.png
+Updated_Deliverables/Corrected_Diagrams_BW/Fig1_System_Architecture.png
+Updated_Deliverables/Corrected_Diagrams_BW/Fig2_Methodology_Pipeline.png
+Updated_Deliverables/Corrected_Diagrams_BW/Fig3_Class_Diagram.png
+Updated_Deliverables/Corrected_Diagrams_BW/Fig3_Software_Component_Diagram.png
+Updated_Deliverables/Corrected_Diagrams_BW/Fig4_Use_Case_Diagram.png
+Updated_Deliverables/Corrected_Diagrams_BW/Fig5_Activity_Diagram.png
+Updated_Deliverables/Corrected_Diagrams_BW/Fig6_Dataset_Organization.png
+Updated_Deliverables/Corrected_Diagrams_BW/Fig6_Dataset_Schema.png
+Updated_Deliverables/Corrected_Diagrams_BW/Fig7_Sequence_Diagram.png
+Updated_Deliverables/Final_FYP2_Report.pdf
+Updated_Deliverables/Solar_Sensing_FYP2_Overleaf_Final.zip
+Updated_Deliverables/Verified_Screenshots_and_Results/cnn_positive_test_predictions.png
+Updated_Deliverables/Verified_Screenshots_and_Results/mask_rcnn_metrics.json
+Updated_Deliverables/Verified_Screenshots_and_Results/solar_temporal_growth.png
+Updated_Deliverables/Verified_Screenshots_and_Results/solarsight_ui_screenshot.png
+Updated_Deliverables/Verified_Screenshots_and_Results/test_cell10_img1.png
+Updated_Deliverables/Verified_Screenshots_and_Results/test_cell12_img2.png
+Updated_Deliverables/Verified_Screenshots_and_Results/yearly_stats.json
+
