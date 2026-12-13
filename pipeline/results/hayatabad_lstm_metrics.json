@@ -1,0 +1,49 @@
+{
+  "bilstm_refiner": {
+    "total_clusters": 16255,
+    "val_accuracy": 0.9946,
+    "val_precision": 0.9862,
+    "val_recall": 0.998,
+    "val_f1": 0.9921,
+    "masked_2024_recovery_recall": 0.9284,
+    "cleaned_detections_count": 25486,
+    "recovered_or_interpolated_count": 4716
+  },
+  "lstm_forecaster_2025_backtest": {
+    "mae_kw": 123.17,
+    "rmse_kw": 195.04,
+    "r2": 0.5929,
+    "mape_pct_over_10kw": 62.1,
+    "predicted_2025_mw": 175.221,
+    "actual_2025_mw": 133.132
+  },
+  "forecast_2026_2028": [
+    {
+      "year": 2026,
+      "source": "LSTM Forecast",
+      "total_solar_arrays": 18243,
+      "total_area_m2": 933819.81,
+      "total_capacity_kw": 185683.92,
+      "total_capacity_mw": 185.684,
+      "adoption_rate_pct": 85.69
+    },
+    {
+      "year": 2027,
+      "source": "LSTM Forecast",
+      "total_solar_arrays": 23175,
+      "total_area_m2": 1257124.88,
+      "total_capacity_kw": 247824.22,
+      "total_capacity_mw": 247.824,
+      "adoption_rate_pct": 87.65
+    },
+    {
+      "year": 2028,
+      "source": "LSTM Forecast",
+      "total_solar_arrays": 28108,
+      "total_area_m2": 1621154.38,
+      "total_capacity_kw": 317053.5,
+      "total_capacity_mw": 317.053,
+      "adoption_rate_pct": 88.04
+    }
+  ]
+}

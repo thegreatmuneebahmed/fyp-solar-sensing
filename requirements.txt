@@ -1,0 +1,11 @@
+# PyTorch and Detectron2 are installed by scripts/install.sh (they need matching builds).
+albumentations
+numpy
+opencv-python
+pillow
+pycocotools
+pyyaml
+setuptools<81  # Detectron2 still imports pkg_resources, removed in setuptools 81
+segmentation-models-pytorch
+tqdm
+ultralytics  # YOLO11 detector; the app runs without it, minus that model

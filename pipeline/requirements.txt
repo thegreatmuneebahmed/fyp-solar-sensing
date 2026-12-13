@@ -1,0 +1,11 @@
+ultralytics
+sahi
+roboflow
+huggingface_hub
+torch
+opencv-python
+numpy
+pandas
+matplotlib
+tqdm
+pyyaml

@@ -1,0 +1,18 @@
+Photo credits for the pictures in this folder. All are openly licensed and were
+found through Openverse (openverse.org). They were cropped and resized.
+
+panel-rows.jpg, panel-strip.jpg
+  "Senate Building Rooftop Solar Panels" by SenateDFL
+  Public domain (Public Domain Mark 1.0)
+  https://www.flickr.com/photos/93998329@N05/28146147628
+
+rooftops-gujarat.jpg
+  "Rooftop Solar panels on homes in Mehsana, Gujarat, India" by Nizil Shah
+  CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  https://commons.wikimedia.org/w/index.php?curid=186534723
+
+rooftop-array.jpg
+  "Rooftop Solar Panels 3KW" by Dr. Chinchu C.
+  CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://commons.wikimedia.org/w/index.php?curid=181545675
+
