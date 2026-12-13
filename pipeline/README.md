@@ -21,3 +21,10 @@ reference.
 
 `results/` holds the saved outputs of the study run, `KMLs/` the grid and area
 boundary, `imagery_download/` the Earth Engine download scripts, and `notebooks/` the YOLO11 and model comparison notebooks.
+
+`hayatabad_training/` holds the two LSTM checkpoints saved by step 6. To rebuild the
+web app's study files from the saved results, run this from the repository root:
+
+```bash
+python3 scripts/export_study.py pipeline/results
+```
